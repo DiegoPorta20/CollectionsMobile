@@ -1,0 +1,3 @@
+tags:
+  # Screenshot generation (test/screenshots). Skipped unless run with --dart-define=SCREENSHOTS=true.
+  screenshots:
